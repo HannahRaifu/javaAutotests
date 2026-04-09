@@ -1,0 +1,8 @@
+autotests$ArrayOperations.class
+autotests$BasicMathOperations.class
+autotests.class
+autotests$ErrorHandling.class
+autotests$AsyncOperations.class
+autotests$StringOperations.class
+autotests$ObjectOperations.class
+TestObj.class
